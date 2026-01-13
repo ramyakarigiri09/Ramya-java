@@ -1,7 +1,7 @@
 public class ReverseString {
     public static void main(String[] args) {
 
-        String str= "This is Ramya";
+        String str= "This is Ramya java program";
         String reverseStr = "";
          Char ch;
 
